@@ -1,0 +1,27 @@
+{
+  "name": "ananya-rohan-wedding-invitation",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Luxury editorial wedding invitation, Host Admin Portal, REST API, and SQLite database for Ananya & Rohan (Udaipur, February 14–16, 2027).",
+  "main": "backend/server.py",
+  "scripts": {
+    "start": "python backend/server.py",
+    "db:init": "python backend/database/init_db.py",
+    "db:reset": "python backend/database/init_db.py --reset",
+    "check:js": "node --check frontend/js/data.js && node --check frontend/js/utils.js && node --check frontend/js/audio.js && node --check frontend/js/app.js && node --check admin/js/admin.js",
+    "check:py": "python -m py_compile backend/server.py backend/database/init_db.py",
+    "check": "npm run check:js && npm run check:py"
+  },
+  "keywords": [
+    "wedding-invitation",
+    "editorial-design",
+    "sqlite",
+    "rest-api",
+    "admin-portal",
+    "python"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

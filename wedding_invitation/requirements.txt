@@ -1,0 +1,2 @@
+# Uses only the Python standard library (sqlite3, http.server, json, pathlib).
+# No external pip packages required.

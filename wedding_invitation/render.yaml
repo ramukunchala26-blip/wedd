@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ananya-rohan-wedding
+    runtime: python
+    buildCommand: python backend/database/init_db.py
+    startCommand: python backend/server.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+    healthCheckPath: /api/health

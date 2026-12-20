@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+backend/database/wedding.db
+*.db-shm
+*.db-wal
+.env
