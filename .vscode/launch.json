@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Wedding Invitation (Chrome)",
+      "type": "chrome",
+      "request": "launch",
+      "file": "${workspaceFolder}/wedding_invitation/frontend/index.html",
+      "webRoot": "${workspaceFolder}/wedding_invitation/frontend"
+    },
+    {
+      "name": "Launch Admin Portal (Chrome)",
+      "type": "chrome",
+      "request": "launch",
+      "file": "${workspaceFolder}/wedding_invitation/admin/index.html",
+      "webRoot": "${workspaceFolder}/wedding_invitation/admin"
+    },
+    {
+      "name": "Launch Wedding Invitation (Edge)",
+      "type": "msedge",
+      "request": "launch",
+      "file": "${workspaceFolder}/wedding_invitation/frontend/index.html",
+      "webRoot": "${workspaceFolder}/wedding_invitation/frontend"
+    },
+    {
+      "name": "Launch Wedding Invitation (Localhost 8080)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://127.0.0.1:8080/frontend/index.html",
+      "webRoot": "${workspaceFolder}/wedding_invitation/frontend"
+    },
+    {
+      "name": "Launch Admin Portal (Localhost 8080)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://127.0.0.1:8080/admin/index.html",
+      "webRoot": "${workspaceFolder}/wedding_invitation/admin"
+    }
+  ]
+}
